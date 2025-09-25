@@ -1,4 +1,4 @@
-Name: GitHub Actions CI Workflow
+name: GitHub Actions CI Workflow
 on: workflow_dispatch
 jobs:
   build:
